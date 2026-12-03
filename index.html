@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Обслуживание и настройка ПК: 36 тем СРС 1.2">
+<title>Обслуживание и настройка ПК</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<div id="progress" role="progressbar" aria-label="Прогресс чтения" aria-valuemin="0" aria-valuemax="100"></div>
+<header class="header">
+  <div class="bar">
+    <button id="burger" class="btn burger" aria-label="Открыть меню тем" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <h1 class="logo">Обслуживание и настройка ПК</h1>
+    <button id="themeBtn" class="btn" aria-label="Переключить тёмную тему">Тема</button>
+  </div>
+  <aside class="student" aria-labelledby="stTitle">
+    <img src="media/photo.jpg" alt="Фото студента Липский Леонид" width="80" height="80">
+    <div>
+      <h2 id="stTitle">Липский Леонид Александрович</h2>
+      <p>Группа: 2ПВТ-25-2 · 2 курс · Специальность: Программно-вычислительные технологии</p>
+      <p>Интересуюсь сборкой ПК и настройкой систем. Хочу работать в IT.</p>
+      <p><a href="mailto:lipskiy09@mail.ru">lipskiy09@mail.ru</a> · <a href="https://github.com/">GitHub</a></p>
+    </div>
+  </aside>
+</header>
+<div class="layout">
+  <nav id="sidebar" class="sidebar" aria-label="Темы">
+    <label for="search" class="sr">Поиск по темам</label>
+    <input id="search" type="search" placeholder="Найти тему…">
+    <div id="topicNav"></div>
+  </nav>
+  <main>
+    <section id="news" class="card" aria-labelledby="newsH">
+      <h2 id="newsH">Новости и тренды</h2>
+      <p>Сайт обновлён: <time id="upd"></time> · Визитов с этого браузера: <b id="visits">1</b></p>
+      <ul>
+        <li><a href="https://support.microsoft.com/windows" target="_blank" rel="noopener">Windows 11 24H2</a> — выпуск 01.10.2024.</li>
+        <li><a href="https://pcisig.com/" target="_blank" rel="noopener">PCIe 7.0</a> — спецификация опубликована в июне 2025.</li>
+        <li><a href="https://support.microsoft.com/windows" target="_blank" rel="noopener">Конец поддержки Windows 10</a> — 14.10.2025.</li>
+      </ul>
+      <p class="note">Проверь даты по ссылкам и добавь свои тренды (DDR5, NVMe Gen5, Secure Boot).</p>
+    </section>
+    <section id="media" class="card" aria-labelledby="mediaH">
+      <h2 id="mediaH">Мультимедиа</h2>
+      <figure><video controls preload="none" width="100%"><source src="media/video1.mp4" type="video/mp4"></video><figcaption>Видео 1: сборка системного блока по шагам (анимация, автор: Липский Л. А.).</figcaption></figure>
+      <figure><video controls preload="none" width="100%"><source src="media/video2.mp4" type="video/mp4"></video><figcaption>Видео 2: этапы установки Windows (анимация, автор: Липский Л. А.).</figcaption></figure>
+      <figure><audio controls preload="none"><source src="media/audio1.mp3" type="audio/mpeg"></audio><figcaption>Аудио: имитация звука работы жёсткого диска (синтезировано, автор: Липский Л. А.).</figcaption></figure>
+    </section>
+    <div id="topics"></div>
+    <section id="feedback" class="card" aria-labelledby="fbH">
+      <h2 id="fbH">Задать вопрос по теме</h2>
+      <form id="form" novalidate>
+        <label for="fName">Имя</label><input id="fName" name="name"><small class="err" data-for="fName"></small>
+        <label for="fMail">Email</label><input id="fMail" name="email" type="email"><small class="err" data-for="fMail"></small>
+        <label for="fTopic">Тема</label><input id="fTopic" name="topic"><small class="err" data-for="fTopic"></small>
+        <label for="fMsg">Сообщение</label><textarea id="fMsg" name="msg" rows="4"></textarea><small class="err" data-for="fMsg"></small>
+        <button class="btn primary" type="submit">Отправить вопрос</button>
+        <p id="ok" role="status"></p>
+      </form>
+    </section>
+  </main>
+</div>
+<footer class="footer">
+  <p>Липский Леонид Александрович · группа 2ПВТ-25-2 · <span id="year"></span> · Источники: learn.microsoft.com, support.microsoft.com</p>
+  <button class="btn" id="up">Наверх</button>
+</footer>
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="Просмотр схемы" hidden><button class="btn" id="mClose" aria-label="Закрыть">✕</button><div id="mBody"></div></div>
+</body>
+</html>
